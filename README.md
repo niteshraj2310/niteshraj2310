@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>When the time is gone, you can never get it back.</i><br>— Stephen King</p>
+<p align="center"><br><i>If you can't argue both sides, you can't argue.</i><br>— Jack Butcher</p>
 <!-- ADVICE:END -->
 
 <!--
