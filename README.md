@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>If you can't argue both sides, you can't argue.</i><br>— Jack Butcher</p>
+<p align="center"><br><i>Your conscience is the measure of the honesty of your selfishness. Listen to it carefully.</i><br>— Richard Bach</p>
 <!-- ADVICE:END -->
 
 <!--
