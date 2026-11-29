@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Your conscience is the measure of the honesty of your selfishness. Listen to it carefully.</i><br>— Richard Bach</p>
+<p align="center"><br><i>You can, you should, and if you're brave enough to start, you will.</i><br>— Stephen King</p>
 <!-- ADVICE:END -->
 
 <!--
