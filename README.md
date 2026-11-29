@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>You can, you should, and if you're brave enough to start, you will.</i><br>— Stephen King</p>
+<p align="center"><br><i>Don't be pushed around by the fears in your mind. Be led by the dreams in your heart.</i><br>— Colin R. Davis</p>
 <!-- ADVICE:END -->
 
 <!--
