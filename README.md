@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Don't be pushed around by the fears in your mind. Be led by the dreams in your heart.</i><br>— Colin R. Davis</p>
+<p align="center"><br><i>You can't build a reputation on what you are going to do.</i><br>— Henry Ford</p>
 <!-- ADVICE:END -->
 
 <!--
