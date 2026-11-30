@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>You can't build a reputation on what you are going to do.</i><br>— Henry Ford</p>
+<p align="center"><br><i>There are few reasons for telling the truth, but for lying the number is infinite.</i><br>— Carlos Ruiz Zafon</p>
 <!-- ADVICE:END -->
 
 <!--
