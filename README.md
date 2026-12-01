@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>There are few reasons for telling the truth, but for lying the number is infinite.</i><br>— Carlos Ruiz Zafon</p>
+<p align="center"><br><i>He who permits himself to tell a lie once, finds it much easier to do it the second time.</i><br>— Thomas Jefferson</p>
 <!-- ADVICE:END -->
 
 <!--
