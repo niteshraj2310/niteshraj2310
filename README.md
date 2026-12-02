@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>He who permits himself to tell a lie once, finds it much easier to do it the second time.</i><br>— Thomas Jefferson</p>
+<p align="center"><br><i>Throughout this life, you can never be certain of living long enough to take another breath.</i><br>— Zen Proverb</p>
 <!-- ADVICE:END -->
 
 <!--
