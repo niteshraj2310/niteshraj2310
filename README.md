@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Throughout this life, you can never be certain of living long enough to take another breath.</i><br>— Zen Proverb</p>
+<p align="center"><br><i>The more you praise and celebrate your life, the more there is in life to celebrate.</i><br>— Oprah Winfrey</p>
 <!-- ADVICE:END -->
 
 <!--
