@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>The more you praise and celebrate your life, the more there is in life to celebrate.</i><br>— Oprah Winfrey</p>
+<p align="center"><br><i>A woman unsatisfied must have luxuries. But a woman who loves a man would sleep on a board.</i><br>— D. H. Lawrence</p>
 <!-- ADVICE:END -->
 
 <!--
