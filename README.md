@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>A woman unsatisfied must have luxuries. But a woman who loves a man would sleep on a board.</i><br>— D. H. Lawrence</p>
+<p align="center"><br><i>Life is one long process of getting tired.</i><br>— Samuel Butler</p>
 <!-- ADVICE:END -->
 
 <!--
