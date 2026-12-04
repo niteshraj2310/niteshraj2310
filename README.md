@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Life is one long process of getting tired.</i><br>— Samuel Butler</p>
+<p align="center"><br><i>Have the fearless attitude of a hero and the loving heart of a child.</i><br>— Soyen Shaku</p>
 <!-- ADVICE:END -->
 
 <!--
