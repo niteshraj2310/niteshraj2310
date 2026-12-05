@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Have the fearless attitude of a hero and the loving heart of a child.</i><br>— Soyen Shaku</p>
+<p align="center"><br><i>When you rise in the morning, form a resolution to make the day a happy one for a fellow creature.</i><br>— Sydney Smith</p>
 <!-- ADVICE:END -->
 
 <!--
