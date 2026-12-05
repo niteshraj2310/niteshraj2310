@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Life is like a wheel. Sooner or later, it always comes around to where you started again.</i><br>— Stephen King</p>
+<p align="center"><br><i>If you see a get rich quick scheme, that's someone else trying to get rich off of you.</i><br>— Naval Ravikant</p>
 <!-- ADVICE:END -->
 
 <!--
