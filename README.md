@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>When you rise in the morning, form a resolution to make the day a happy one for a fellow creature.</i><br>— Sydney Smith</p>
+<p align="center"><br><i>Life is like a wheel. Sooner or later, it always comes around to where you started again.</i><br>— Stephen King</p>
 <!-- ADVICE:END -->
 
 <!--
