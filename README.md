@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Anger exceeding limits causes fear and excessive kindness eliminates respect.</i><br>— Euripides</p>
+<p align="center"><br><i>Successful people are not without problems. They're simply people who've learned to solve their problems.</i><br>— Earl Nightingale</p>
 <!-- ADVICE:END -->
 
 <!--
