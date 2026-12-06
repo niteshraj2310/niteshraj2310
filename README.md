@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>If you see a get rich quick scheme, that's someone else trying to get rich off of you.</i><br>— Naval Ravikant</p>
+<p align="center"><br><i>Anger exceeding limits causes fear and excessive kindness eliminates respect.</i><br>— Euripides</p>
 <!-- ADVICE:END -->
 
 <!--
