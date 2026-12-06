@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Successful people are not without problems. They're simply people who've learned to solve their problems.</i><br>— Earl Nightingale</p>
+<p align="center"><br><i>A life without a cause is a life without effect.</i><br>— Paulo Coelho</p>
 <!-- ADVICE:END -->
 
 <!--
