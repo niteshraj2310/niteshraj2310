@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>A life without a cause is a life without effect.</i><br>— Paulo Coelho</p>
+<p align="center"><br><i>The difference between impossible and possible is a willing heart.</i><br>— Lolly Daskal</p>
 <!-- ADVICE:END -->
 
 <!--
