@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>The difference between impossible and possible is a willing heart.</i><br>— Lolly Daskal</p>
+<p align="center"><br><i>Always keep your eyes open. Keep watching. Because whatever you see can inspire you.</i><br>— Grace Coddington</p>
 <!-- ADVICE:END -->
 
 <!--
