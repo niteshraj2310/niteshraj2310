@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Always keep your eyes open. Keep watching. Because whatever you see can inspire you.</i><br>— Grace Coddington</p>
+<p align="center"><br><i>Nothing is impossible. The word itself says 'I'm possible!'</i><br>— Audrey Hepburn</p>
 <!-- ADVICE:END -->
 
 <!--
