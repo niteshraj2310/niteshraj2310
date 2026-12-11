@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>The great use of life is to spend it for something that will outlast it.</i><br>— William James</p>
+<p align="center"><br><i>Death and life have their determined appointments; riches and honors depend upon heaven.</i><br>— Confucius</p>
 <!-- ADVICE:END -->
 
 <!--
