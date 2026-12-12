@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Death and life have their determined appointments; riches and honors depend upon heaven.</i><br>— Confucius</p>
+<p align="center"><br><i>Walk towards the sunshine, and the shadows will fall behind you.</i><br>— Mary Engelbreit</p>
 <!-- ADVICE:END -->
 
 <!--
