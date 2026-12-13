@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Walk towards the sunshine, and the shadows will fall behind you.</i><br>— Mary Engelbreit</p>
+<p align="center"><br><i>Make your life a mission - not an intermission.</i><br>— Unknown</p>
 <!-- ADVICE:END -->
 
 <!--
