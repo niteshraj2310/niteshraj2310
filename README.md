@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Make your life a mission - not an intermission.</i><br>— Unknown</p>
+<p align="center"><br><i>If you want others to be happy, practice compassion. If you want to be happy, practice compassion.</i><br>— Dalai Lama</p>
 <!-- ADVICE:END -->
 
 <!--
