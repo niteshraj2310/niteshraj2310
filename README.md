@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Until you make the unconscious conscious, it will direct your life and you will call it fate.</i><br>— Carl Jung</p>
+<p align="center"><br><i>Given the choice between the experience of pain and nothing, I would choose pain.</i><br>— William Faulkner</p>
 <!-- ADVICE:END -->
 
 <!--
