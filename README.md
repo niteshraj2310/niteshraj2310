@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Given the choice between the experience of pain and nothing, I would choose pain.</i><br>— William Faulkner</p>
+<p align="center"><br><i>Success is within the reach of just about everyone.</i><br>— Lolly Daskal</p>
 <!-- ADVICE:END -->
 
 <!--
