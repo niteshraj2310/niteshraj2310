@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Success is within the reach of just about everyone.</i><br>— Lolly Daskal</p>
+<p align="center"><br><i>Life is a series of choices and all we can do is make them.</i><br>— Kamal Ravikant</p>
 <!-- ADVICE:END -->
 
 <!--
