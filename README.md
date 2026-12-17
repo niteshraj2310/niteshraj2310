@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Not all readers are leaders, but all leaders are readers.</i><br>— Harry S. Truman</p>
+<p align="center"><br><i>Freedom lies in being bold.</i><br>— Robert Frost</p>
 <!-- ADVICE:END -->
 
 <!--
