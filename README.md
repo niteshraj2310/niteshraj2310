@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Life is a series of choices and all we can do is make them.</i><br>— Kamal Ravikant</p>
+<p align="center"><br><i>Do your duty and a little more and the future will take care of itself.</i><br>— Andrew Carnegie</p>
 <!-- ADVICE:END -->
 
 <!--
