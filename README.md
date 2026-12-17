@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Freedom lies in being bold.</i><br>— Robert Frost</p>
+<p align="center"><br><i>If anything is worth doing, do it with all your heart.</i><br>— Buddha</p>
 <!-- ADVICE:END -->
 
 <!--
