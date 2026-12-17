@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Do your duty and a little more and the future will take care of itself.</i><br>— Andrew Carnegie</p>
+<p align="center"><br><i>Not all readers are leaders, but all leaders are readers.</i><br>— Harry S. Truman</p>
 <!-- ADVICE:END -->
 
 <!--
