@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>A liar knows that he is a liar, but one who speaks mere portions of truth in order to deceive is a craftsman of destruction.</i><br>— Criss Jami</p>
+<p align="center"><br><i>If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes.</i><br>— Andrew Carnegie</p>
 <!-- ADVICE:END -->
 
 <!--
