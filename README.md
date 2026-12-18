@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Enjoy when you can, and endure when you must.</i><br>— Johann Wolfgang von Goethe</p>
+<p align="center"><br><i>A liar knows that he is a liar, but one who speaks mere portions of truth in order to deceive is a craftsman of destruction.</i><br>— Criss Jami</p>
 <!-- ADVICE:END -->
 
 <!--
