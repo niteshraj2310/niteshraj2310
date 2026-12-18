@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>The only thing we have to fear is fear itself.</i><br>— Franklin D. Roosevelt</p>
+<p align="center"><br><i>Enjoy when you can, and endure when you must.</i><br>— Johann Wolfgang von Goethe</p>
 <!-- ADVICE:END -->
 
 <!--
