@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>If anything is worth doing, do it with all your heart.</i><br>— Buddha</p>
+<p align="center"><br><i>The only thing we have to fear is fear itself.</i><br>— Franklin D. Roosevelt</p>
 <!-- ADVICE:END -->
 
 <!--
