@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>If they wrote it to make money, don't read it.</i><br>— Naval Ravikant</p>
+<p align="center"><br><i>True it is, we only hate those whom we do not know.</i><br>— Andrew Carnegie</p>
 <!-- ADVICE:END -->
 
 <!--
