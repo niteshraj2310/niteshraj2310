@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>True it is, we only hate those whom we do not know.</i><br>— Andrew Carnegie</p>
+<p align="center"><br><i>Working hard for something we don't care about is called stress: Working hard for something we love is called passion.</i><br>— Simon Sinek</p>
 <!-- ADVICE:END -->
 
 <!--
