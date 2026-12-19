@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes.</i><br>— Andrew Carnegie</p>
+<p align="center"><br><i>If they wrote it to make money, don't read it.</i><br>— Naval Ravikant</p>
 <!-- ADVICE:END -->
 
 <!--
