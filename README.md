@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Great things are not done by impulse, but by a series of small things brought together.</i><br>— Vincent van Gogh</p>
+<p align="center"><br><i>Gratitude is the fairest blossom which springs from the soul.</i><br>— Henry Ward Beecher</p>
 <!-- ADVICE:END -->
 
 <!--
