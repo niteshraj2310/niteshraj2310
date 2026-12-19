@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Working hard for something we don't care about is called stress: Working hard for something we love is called passion.</i><br>— Simon Sinek</p>
+<p align="center"><br><i>Great things are not done by impulse, but by a series of small things brought together.</i><br>— Vincent van Gogh</p>
 <!-- ADVICE:END -->
 
 <!--
