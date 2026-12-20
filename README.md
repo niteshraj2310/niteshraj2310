@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>We learn by pushing ourselves and finding what really lies at the outer reaches of our abilities.</i><br>— Josh Waitzkin</p>
+<p align="center"><br><i>A good teacher opens the door for you, but you must enter the room by yourself.</i><br>— Zen Proverb</p>
 <!-- ADVICE:END -->
 
 <!--
