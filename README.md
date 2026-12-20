@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>A good teacher opens the door for you, but you must enter the room by yourself.</i><br>— Zen Proverb</p>
+<p align="center"><br><i>Stress happens when the mind resists what is.</i><br>— Dan Millman</p>
 <!-- ADVICE:END -->
 
 <!--
