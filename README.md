@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Only when the tide goes out do you discover who's been swimming naked.</i><br>— Warren Buffett</p>
+<p align="center"><br><i>The world would go on even without you. Don't take yourself so seriously.</i><br>— Norman Vincent Peale</p>
 <!-- ADVICE:END -->
 
 <!--
