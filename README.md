@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Stress happens when the mind resists what is.</i><br>— Dan Millman</p>
+<p align="center"><br><i>Only when the tide goes out do you discover who's been swimming naked.</i><br>— Warren Buffett</p>
 <!-- ADVICE:END -->
 
 <!--
