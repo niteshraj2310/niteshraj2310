@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>In the long run, the sharpest weapon of all is a kind and gentle spirit.</i><br>— Anne Frank</p>
+<p align="center"><br><i>The strongest and sweetest songs yet remain to be sung.</i><br>— Walt Whitman</p>
 <!-- ADVICE:END -->
 
 <!--
