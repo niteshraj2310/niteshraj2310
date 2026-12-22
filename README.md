@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>The more we value things, the less we value ourselves.</i><br>— Bruce Lee</p>
+<p align="center"><br><i>There is only one thing that makes a dream impossible to achieve: the fear of failure.</i><br>— Paulo Coelho</p>
 <!-- ADVICE:END -->
 
 <!--
