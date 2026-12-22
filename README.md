@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>The strongest and sweetest songs yet remain to be sung.</i><br>— Walt Whitman</p>
+<p align="center"><br><i>The more we value things, the less we value ourselves.</i><br>— Bruce Lee</p>
 <!-- ADVICE:END -->
 
 <!--
