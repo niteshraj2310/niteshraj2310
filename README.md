@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Understanding that rests in what it does not understand is the finest.</i><br>— Zhuangzi</p>
+<p align="center"><br><i>If you are ever the smartest person in the room, you are in the wrong room.</i><br>— C. Sean McGee</p>
 <!-- ADVICE:END -->
 
 <!--
