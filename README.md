@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>There is only one thing that makes a dream impossible to achieve: the fear of failure.</i><br>— Paulo Coelho</p>
+<p align="center"><br><i>Understanding that rests in what it does not understand is the finest.</i><br>— Zhuangzi</p>
 <!-- ADVICE:END -->
 
 <!--
