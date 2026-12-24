@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Re-examine all that you have been told... dismiss that which insults your soul.</i><br>— Walt Whitman</p>
+<p align="center"><br><i>Greatness comes from living with purpose and passion.</i><br>— Ralph Marston</p>
 <!-- ADVICE:END -->
 
 <!--
