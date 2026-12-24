@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Greatness comes from living with purpose and passion.</i><br>— Ralph Marston</p>
+<p align="center"><br><i>As you think, you travel, and as you love, you attract.</i><br>— James Allen</p>
 <!-- ADVICE:END -->
 
 <!--
