@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>As you think, you travel, and as you love, you attract.</i><br>— James Allen</p>
+<p align="center"><br><i>Human behavior flows from three main sources: desire, emotion, and knowledge.</i><br>— Plato</p>
 <!-- ADVICE:END -->
 
 <!--
