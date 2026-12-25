@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Human behavior flows from three main sources: desire, emotion, and knowledge.</i><br>— Plato</p>
+<p align="center"><br><i>Focus on how far you have come in life rather than looking at the accomplishments of others.</i><br>— Lolly Daskal</p>
 <!-- ADVICE:END -->
 
 <!--
