@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Focus on how far you have come in life rather than looking at the accomplishments of others.</i><br>— Lolly Daskal</p>
+<p align="center"><br><i>Not how long, but how well you have lived is the main thing.</i><br>— Seneca</p>
 <!-- ADVICE:END -->
 
 <!--
