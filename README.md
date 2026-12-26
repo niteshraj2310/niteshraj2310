@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>What a book a devil's chaplain might write on the clumsy, wasteful, blundering, low, and horribly cruel work of nature!</i><br>— Charles Darwin</p>
+<p align="center"><br><i>Have the courage to follow your heart and intuition. They somehow know what you truly want to become.</i><br>— Steve Jobs</p>
 <!-- ADVICE:END -->
 
 <!--
