@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Force has no place where there is need of skill.</i><br>— Herodotus</p>
+<p align="center"><br><i>Productize your perspective.</i><br>— Jack Butcher</p>
 <!-- ADVICE:END -->
 
 <!--
