@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Success is an iceberg.</i><br>— Unknown</p>
+<p align="center"><br><i>What a book a devil's chaplain might write on the clumsy, wasteful, blundering, low, and horribly cruel work of nature!</i><br>— Charles Darwin</p>
 <!-- ADVICE:END -->
 
 <!--
