@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>A memory is a beautiful thing, it's almost a desire that you miss.</i><br>— Gustave Flaubert</p>
+<p align="center"><br><i>Real learning comes about when the competitive spirit has ceased.</i><br>— Jiddu Krishnamurti</p>
 <!-- ADVICE:END -->
 
 <!--
