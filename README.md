@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Real learning comes about when the competitive spirit has ceased.</i><br>— Jiddu Krishnamurti</p>
+<p align="center"><br><i>There can be no deep disappointment where there is not deep love.</i><br>— Martin Luther King, Jr.</p>
 <!-- ADVICE:END -->
 
 <!--
