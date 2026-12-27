@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Productize your perspective.</i><br>— Jack Butcher</p>
+<p align="center"><br><i>A memory is a beautiful thing, it's almost a desire that you miss.</i><br>— Gustave Flaubert</p>
 <!-- ADVICE:END -->
 
 <!--
