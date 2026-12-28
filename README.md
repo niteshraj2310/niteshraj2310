@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>I'm not afraid of death, but I'm in no hurry to die.</i><br>— Stephen Hawking</p>
+<p align="center"><br><i>Most people dabble their way through life, never deciding to master anything in particular.</i><br>— Tony Robbins</p>
 <!-- ADVICE:END -->
 
 <!--
