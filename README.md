@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Most people dabble their way through life, never deciding to master anything in particular.</i><br>— Tony Robbins</p>
+<p align="center"><br><i>The harder you work, the harder it is to surrender.</i><br>— Vince Lombardi</p>
 <!-- ADVICE:END -->
 
 <!--
