@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>If I can pay the bills, I'm happy.</i><br>— Morgan Wootten</p>
+<p align="center"><br><i>Take care of your cents: dollars will take care of themselves.</i><br>— Thomas Jefferson</p>
 <!-- ADVICE:END -->
 
 <!--
