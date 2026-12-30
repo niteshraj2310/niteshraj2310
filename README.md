@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Take care of your cents: dollars will take care of themselves.</i><br>— Thomas Jefferson</p>
+<p align="center"><br><i>Only when I fall do I get up again.</i><br>— Vincent van Gogh</p>
 <!-- ADVICE:END -->
 
 <!--
