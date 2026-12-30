@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Only when I fall do I get up again.</i><br>— Vincent van Gogh</p>
+<p align="center"><br><i>A man who dares to waste one hour of time has not discovered the value of life.</i><br>— Charles Darwin</p>
 <!-- ADVICE:END -->
 
 <!--
