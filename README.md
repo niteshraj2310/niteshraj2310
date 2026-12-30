@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>A man who dares to waste one hour of time has not discovered the value of life.</i><br>— Charles Darwin</p>
+<p align="center"><br><i>To handle yourself, use your head; to handle others, use your heart.</i><br>— Eleanor Roosevelt</p>
 <!-- ADVICE:END -->
 
 <!--
