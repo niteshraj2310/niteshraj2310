@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>To handle yourself, use your head; to handle others, use your heart.</i><br>— Eleanor Roosevelt</p>
+<p align="center"><br><i>Leadership is solving problems</i><br>— Colin Powell</p>
 <!-- ADVICE:END -->
 
 <!--
