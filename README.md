@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Empty your mind, be formless, shapeless, like water.</i><br>— Bruce Lee</p>
+<p align="center"><br><i>Everything has beauty but not everyone sees it.</i><br>— Confucius</p>
 <!-- ADVICE:END -->
 
 <!--
