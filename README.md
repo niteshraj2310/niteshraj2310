@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>A minute's success pays the failure of years.</i><br>— Robert Browning</p>
+<p align="center"><br><i>Do not look for approval except for the consciousness of doing your best.</i><br>— Andrew Carnegie</p>
 <!-- ADVICE:END -->
 
 <!--
