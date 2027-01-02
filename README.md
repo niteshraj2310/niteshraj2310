@@ -1,5 +1,5 @@
 <!-- ADVICE:START -->
-<p align="center"><br><i>Do not look for approval except for the consciousness of doing your best.</i><br>— Andrew Carnegie</p>
+<p align="center"><br><i>If you are ever the smartest person in the room, you are in the wrong room.</i><br>— C. Sean McGee</p>
 <!-- ADVICE:END -->
 
 <!--
